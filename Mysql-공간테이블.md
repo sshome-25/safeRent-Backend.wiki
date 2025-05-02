@@ -78,6 +78,9 @@ MySQL에서 제공하는 주요 공간 데이터 함수는 다음과 같이 구�
 | `ST_AsText` | 공간 객체를 WKT 형식으로 변환 | `ST_AsText(g)` |
 | `ST_AsBinary` | 공간 객체를 WKB 형식으로 변환 | `ST_AsBinary(g)` |
 
+**우리가 사용할 함수는 `ST_PointFromText` 와 `ST_AsText`를 주로 활용합니다. 이때의 WKT값 이란 point(위도, 경도) 입니다.**
+
+
 ### 객체 속성 함수
 
 | 함수 | 설명 | 서명 |
