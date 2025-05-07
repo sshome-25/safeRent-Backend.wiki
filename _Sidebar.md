@@ -5,4 +5,5 @@
 
 ## 📂 기타 문서
 
+https://github.com/sshome-25/safeRent-Backend/wiki/Mysql-%EA%B3%B5%EA%B0%84%ED%85%8C%EC%9D%B4%EB%B8%94
 ---
