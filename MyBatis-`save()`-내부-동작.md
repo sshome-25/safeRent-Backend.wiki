@@ -29,7 +29,12 @@ JDBC는 Statement.getGeneratedKeys() 메서드를 사용하여 데이터베이�
 중요 포인트
 ```
 데이터베이스 의존성: 이 과정은 데이터베이스의 AUTO_INCREMENT 기능에 의존합니다. 스프링이나 MyBatis가 다음 값을 미리 알거나 할당하지 않습니다.
+
 JDBC 기능 활용: JDBC API의 getGeneratedKeys() 메서드를 사용하여 데이터베이스에서 생성된 키를 가져옵니다.
+
 객체 참조 전달: Java에서 객체는 참조로 전달되므로, MyBatis가 같은 객체 참조에 대해 id 필드를 설정하면 호출자에게도 그 변경이 보입니다.
+
 트랜잭션 내 작업: 이 모든 과정은 트랜잭션 내에서 이루어지므로, 트랜잭션이 롤백되면 데이터베이스에서 할당된 AUTO_INCREMENT 값도 롤백됩니다.
 ```
+
+auto-increment 시 실패한 쿼리에도 키 값이 소모 됩니다.
