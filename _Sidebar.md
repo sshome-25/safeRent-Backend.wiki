@@ -2,6 +2,7 @@
 
 ## 🛠 문제 해결 문서
 - [매물 조회 쿼리 개선](https://github.com/sshome-25/safeRent-Backend/wiki/%EB%A7%A4%EB%AC%BC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%EA%B0%9C%EC%84%A0)
+- [JOOQ 도입](https://github.com/sshome-25/safeRent-Backend/wiki/JOOQ-%EB%8F%84%EC%9E%85)
 
 ## 📂 기타 문서
 - [공간 데이터](https://github.com/sshome-25/safeRent-Backend/wiki/Mysql-%EA%B3%B5%EA%B0%84%ED%85%8C%EC%9D%B4%EB%B8%94)
